@@ -74,7 +74,6 @@ entries:
   - {name: metanorma-manifest, slot: 0, entrypoint: /bin/metanorma-manifest, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: asciidoctor, slot: 0, entrypoint: /bin/asciidoctor, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: canon, slot: 0, entrypoint: /bin/canon, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: coradoc, slot: 0, entrypoint: /bin/coradoc, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: expressir, slot: 0, entrypoint: /bin/expressir, runtime_ref: "@@RUNTIME_REF@@"}
   # the chocolatey OIML leg's packaged answer (chocolatey-metanorma#89)
   - {name: fontist, slot: 0, entrypoint: /bin/fontist, runtime_ref: "@@RUNTIME_REF@@"}
@@ -90,19 +89,14 @@ entries:
   - {name: plurimath, slot: 0, entrypoint: /bin/plurimath, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: png_conform, slot: 0, entrypoint: /bin/png_conform, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: relaton, slot: 0, entrypoint: /bin/relaton, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: reverse_adoc, slot: 0, entrypoint: /bin/reverse_adoc, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: suma, slot: 0, entrypoint: /bin/suma, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: svg_conform, slot: 0, entrypoint: /bin/svg_conform, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: unitsdb, slot: 0, entrypoint: /bin/unitsdb, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: vectory, slot: 0, entrypoint: /bin/vectory, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: w2a, slot: 0, entrypoint: /bin/w2a, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: w2m, slot: 0, entrypoint: /bin/w2m, runtime_ref: "@@RUNTIME_REF@@"}
   # --- declared-but-inactive in L1 (active: false): still argv0-
   # dispatchable here — the distributor chooses what to lay down
   - {name: cabriolet, slot: 0, entrypoint: /bin/cabriolet, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: console, slot: 0, entrypoint: /bin/console, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: convert2oscalyaml.rb, slot: 0, entrypoint: /bin/convert2oscalyaml.rb, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: ea, slot: 0, entrypoint: /bin/ea, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: ebnf, slot: 0, entrypoint: /bin/ebnf, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: emf, slot: 0, entrypoint: /bin/emf, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: emfsvg, slot: 0, entrypoint: /bin/emfsvg, runtime_ref: "@@RUNTIME_REF@@"}
@@ -114,9 +108,7 @@ entries:
   - {name: ldiff, slot: 0, entrypoint: /bin/ldiff, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: loc-mods, slot: 0, entrypoint: /bin/loc-mods, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: nokogiri, slot: 0, entrypoint: /bin/nokogiri, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: premailer, slot: 0, entrypoint: /bin/premailer, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: rdf, slot: 0, entrypoint: /bin/rdf, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: reverse_markdown, slot: 0, entrypoint: /bin/reverse_markdown, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: rng, slot: 0, entrypoint: /bin/rng, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: rougify, slot: 0, entrypoint: /bin/rougify, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: setup, slot: 0, entrypoint: /bin/setup, runtime_ref: "@@RUNTIME_REF@@"}
