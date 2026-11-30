@@ -31,8 +31,8 @@
 schema_version: 1
 
 tebako:
-  version: 2.8.87
-  release: v2.8.87
+  version: 2.8.88
+  release: v2.8.88
   sha256:
     # The installer legs (spec 16 §7) stage the FOUR PATH tools — tebako,
     # tebako-shim, tfs, tebako-pkg — so the CLI + dispatcher pins join the
@@ -40,43 +40,43 @@ tebako:
     # the MSI leg's windows-ucrt64). pins.rb fails CLOSED on a missing
     # pin, named.
     tebako-pkg:
-      macos-arm64: 3847b5ecb7d95e0564d35484f3efe4b618500881473b9762d1e0af1a205ecb53
-      macos-x86_64: ba1436ae27f0e75e8c80601ce3c748ad2811ceeeef3bb457b63afc84e4fe1c0c
-      linux-gnu-x86_64: f654d4cb3ac2878502926c7c6d8f6c0e94346a92c4a2e003ac50157024e2df09
-      linux-gnu-arm64: abf89cc68668b4a43fe6aed2d98a79af0c7834b9646890305270207bb3c462e1
-      linux-musl-x86_64: e53d650efeb99e1a885f2ac76ae239f52a82be00258160bc6cbdedb7a0f109ad
-      linux-musl-arm64: e3aa2c6bb67436c9e699b53cbb2f7f860393deb031220adc377945694ce0816b
-      windows-ucrt64: 517d2e46109f3a78681558ceffd7034e2fd5921b1e69513dcb24fd69acda03e3
+      macos-arm64: 6724447c1f6092e0d6609ebfcfc39b2a7f638d22181897e1a8f86dfb675852cf
+      macos-x86_64: f18e0f119286990a08a072e6f2996ae0c8288d04ba36fdf648dda8f026629dbf
+      linux-gnu-x86_64: 7d420e2d1018087120d2044e258633dd2352c73888b9b5ecfc449eb6b98b665b
+      linux-gnu-arm64: ad2a3114f7dac1255919d58948d6442a8c0d27147e273a8df19079202a0bbd11
+      linux-musl-x86_64: 930a6bf7b7e81b7693a22c3e9f248819b3d68b18a3022548961b1f8ecdfa22bb
+      linux-musl-arm64: f02780efd26f5d7444bd96cfe9dc87801593279e7df4131a25f040621b12405d
+      windows-ucrt64: 6e4c3dd632a88d24b526d91af5ef351d6677b87d59d967a3b427ba8eca2b8950
     tebako-bootstrap:
-      macos-arm64: 57a25de05803a677eb739abecb98f4fa613206a0b9dc579fac5c2d63b5b508ba
-      macos-x86_64: b30b21d5886dd2a104768c567aae78c43c8d5c948635a27cf145d132f715c978
-      linux-gnu-x86_64: b9cb9a888e2a70884f6ea39a02be73ba4cd7c05f0590a028d3123c8fde1402cc
-      linux-gnu-arm64: 6567f53bdad9daea3b8d6ae7f2b73848c361acd9dc2ca9e9aae283cc88efe530
-      linux-musl-x86_64: cc1d9b21ad2e0aa303078ccb85b5d42c9208c24f6b3aab19a47d90dce28201a4
-      linux-musl-arm64: e60fbe80bc1cba83cac300e3dd08d0402016ae3d36a201fbc7deb20183df3207
-      windows-ucrt64: 653065c255e8fe3d88a0fea4be69c6e95e77020565eeb350493da3f69d05ea86
+      macos-arm64: 8f4a0a8de558bb043b1237a64c801cc967884e82d83c1401c9da9b2fe994d201
+      macos-x86_64: 70e06b00338587bc3c9935209e89f59e4ecdc5f53311a887943f61eee834e6b8
+      linux-gnu-x86_64: f96b12ad7ef10fba6cc707158beefcf2f431b822d9bc7d842be4094b7dd7492e
+      linux-gnu-arm64: 31d438b7077a48c4df455b0948d003a26b343bf94227cbbbd98797d94d155284
+      linux-musl-x86_64: 425173a732b0b8f22f7ea618f79c73363536c0af0f6387d0f0735b432cb40257
+      linux-musl-arm64: dbff91365e0d9db196adc14eb2ba5bf1fd39980423846ac328674d91b3a2c46d
+      windows-ucrt64: af284af0e521f81d0397ce1b97c7baaa457c1e5a8df6fac3eeae6338ea5ede1c
     tfs:
-      macos-arm64: 75e54a53f88456dde008c7d9cf64e626897b89c64bf1b3c0e4466b6274377d60
-      macos-x86_64: c8dd68434362efde62b1d5d55820b74cfb0fa4081d1d7734f68f86946c6fc12e
-      linux-gnu-x86_64: 30bf19d50a3985551ce55816ac530d24800d4d08ce4baac50550b93dd137dfa7
-      linux-gnu-arm64: 27e4c16762c1d15cc1edfb9c1cf0edf52aa761ce3c51d03f3cc032e22cb39574
-      linux-musl-x86_64: 8fbe44c4daf492f017a30112636e6de8be20b09e108f61aff486a9d0089ad782
-      linux-musl-arm64: b6591fb106293cf505f93a56a2fb34c7856b03d249eca9ce476c2691f26f1bbf
-      windows-ucrt64: 8bb8234de3ae7a9d8b1781114956166fbba3baddd2b8d92b4f780090c4722391
+      macos-arm64: efecb0560624ce27d1bd3ead0b00f72f50e239f17a567c6d7a8540c64e965aae
+      macos-x86_64: 24a16ab942ba400888310a11a7a74a9f2803568a5c76993fdf1a19c27614057f
+      linux-gnu-x86_64: 46a7bbf6da51155a153a28df2e6ff7264ec2652d798def90fa946a94f34f0e9b
+      linux-gnu-arm64: 83705391f936a88716d69041c45b1781b046e3611293934694537f2ed5955af1
+      linux-musl-x86_64: 74e3dce50d43b6ea30e984cfc99cfb4568320cf83ddca5928f4230a1e150f4c5
+      linux-musl-arm64: ad4a92f854d6b8cb95968f048bfdd6469f1697befaae9c49f08c1bc80dd92400
+      windows-ucrt64: d8c98417d0c0019c89692e35135dcc6f53cdc8913aaddfae6e63475609d670f7
     tebako:
-      macos-arm64: 59dc21e73eaea29d82d323b665be87b73610dbf5361ad5f63c635be7ff2b60d9
-      macos-x86_64: a82d97aeb401bd188eaeb17c6df88452a19f90c6b43ad1288732d6862e26dbbf
-      linux-gnu-x86_64: c9d9d0d1285735cb10ad006bee776cfe50c1c42cec980c2bc18cb7913f6c6d62
-      linux-musl-x86_64: 60847e4247ca0e5f6b309fb5f854da50417a872b4b98f9fc258a4ba7a5930d82
-      linux-musl-arm64: c784b7aa4be290987cdf21ff377d3e3f737c595034614ac0a6944b918fcc56aa
-      windows-ucrt64: 730236f06d26fb87d52067503ada85e79e86663a90a3d8a97eae81fab6eee6e6
+      macos-arm64: 57c1528e1d78c1884b62455ed23e03522551b91f7f4cd4bc897aa2f6d4c74191
+      macos-x86_64: ff940a361787f7479b15c0271fb4044b76c355b4249dcf035d806d866e7c2c80
+      linux-gnu-x86_64: 8fe79ae5aedb39dbe65a7ddb1707f8bd62899bf7886f49fba5522b08feb16b4e
+      linux-musl-x86_64: 057c08e89cf7a37c6fa3a86aec147548fe4422cc7d652cce00cdf37803e3bed4
+      linux-musl-arm64: 9f21c0e76434b88b9c3c798f353d3dc6126188f557c68b1c8cbdafe768991b77
+      windows-ucrt64: 2fb51106941a17911dbab49d33a4edaf2177d563757a4f6a36177eb24ceb27f6
     tebako-shim:
-      macos-arm64: 8cc87b2ca00bb6bb269a4cf3700810ebd82951de5a8b5a40703a5fabf59b19cd
-      macos-x86_64: 110dfee783d19f44cdbd45813bb83f9fddd73a3417d87b52613490a9eff060bf
-      linux-gnu-x86_64: 8d444e4ccff4739bcd8d7348ae965dea1984455763cfe9f067fffb8461727040
-      linux-musl-x86_64: fda3b1c47dcaf8c00dcb24cb207edc6a9bff1fda3276701ddc9ced290da9ee2e
-      linux-musl-arm64: ea05bfd8b514b2cade096a8631ae4cafa00c5d9a48e56cb10ff4703073fe91c4
-      windows-ucrt64: f8b6fccb72e45adbad7e873c7bc5127693ac08562f44f41e60cb0e3da27a1e9f
+      macos-arm64: fce48a626a24c2aa5e1fdd158ea5db74e16a291a6e51daf995ab5af0e234319a
+      macos-x86_64: 78ec851f9db121993074d10f37e66ed77edb85710c4ffc6968ab0b37338555ab
+      linux-gnu-x86_64: 96d6ad370ed4821e5d6241b234261ba946244eb4d71107f0f82fa925cc92330c
+      linux-musl-x86_64: f51b1bf570dffed52bc90191b658d75132504818a5a2fd28b6604166a75bba42
+      linux-musl-arm64: 3767cd444976ec9238f72da4461b4205fb39312ae5b73d6f7600c5ec3f4efb9a
+      windows-ucrt64: 98b072a2a750fbf6cbd4f7f3bf60079afeaa79ff00e6fd1eca389d158074bd1a
 
 runtime:
   # The runtime reference every package entry carries:
