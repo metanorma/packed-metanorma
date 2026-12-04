@@ -86,39 +86,40 @@ runtime:
   # only the explicit 1.17.0-ruby3.3 fallback flavor (owner decision — the
   # 2026-08-26 "hold 3.3 for the v1 benchmark comparison" note is
   # superseded; 1.17 runs ruby 4.0 as default).
-  # 0.17.16 is the current factory line: one release tag per version whose
+  # 0.17.17 is the current factory line: one release tag per version whose
   # per-platform registry rows carry the release ref (the resolver rides
   # them). The musl pairs exist only on this line (the image-era shape) —
-  # the Alpine lane's runtime side. 0.17.16 is the v2.8.85 line's runtime
-  # (tebako-runtime-ruby@84ca2149 pins the toolchain): it carries the
-  # atomic exec-cache install (the mn2pdf java-child race, tebako#1112),
-  # the macOS in-process file-IO arm (tebako#1126), the jail device
-  # exemption (tebako#1128), the registry chase (tebako#1100), and the
-  # spawn probe (tebako#1127) — the digests below mirror the line's
-  # published .sha256 sidecars, cross-checked against the registry's
-  # 4.0.9-0.17.16 rows.
-  release: v0.17.16 # tamatebako/tebako-runtime-ruby line (the release tag the registry rows name)
-  tebako: 0.17.16 # the runtime line (tebako=<abi> in the ref)
+  # the Alpine lane's runtime side. 0.17.17 is the getcwd-spin fix line
+  # (tebako#1158 — the shim's cwd resolution spun on the 0.17.16 line,
+  # burning the covenant gate's warm dispatch on Intel: 68 s vs the
+  # bound; the resolver's ABI matching correctly fell back to the buggy
+  # line until the macos-x86_64 + windows-ucrt64 legs were re-published
+  # and the registry render landed all platforms on 0.17.17) — the
+  # digests below mirror the line's published .sha256 sidecars,
+  # cross-checked against the registry's 4.0.9-0.17.17 rows.
+  release: v0.17.17 # tamatebako/tebako-runtime-ruby line (the release tag the registry rows name)
+  tebako: 0.17.17 # the runtime line (tebako=<abi> in the ref)
   ruby: 4.0.9 # the interpreter version
   sha256:
     exe:
-      macos-arm64: 19aa2d026de4fa3133b48d9afe3f336e07ffe3aa235c8a233c32ac8195846186
-      linux-gnu-x86_64: 86a2672f6eef4963d99d5d94af567d02e60a7d11986da43c2e2239ffc421737e
-      windows-ucrt64: b01c993bd301a52dfb0680f0c9232f6f4dbb60dab772e9db209b7fabd8efdd27
-      linux-musl-x86_64: d1afa8e31f18a49a0ff95c68ecbd94f847703851729989b07bc8b83bc3cd8649
-      linux-musl-arm64: a8f4e2a5a9af2bce055aeef4f98025338729dd669afcd528e25c41f535f36bd1
-      macos-x86_64: aec5e7a7121b92a4188c8c2388e68f358d4b3cacf0bcb7c7f6c81b6a831239fc
-      linux-gnu-arm64: c00b2e3ababd86ff582644567de15bf14dee7109c656c09b2b353a64925b0960
+      macos-arm64: 423ad2bed82392563b3dd13a231b87e9226227f2d896d2a2eba192e86bce90b2
+      linux-gnu-x86_64: 9fa4095894cb3fb36c904a271bed83a51b8c5ff0cad74b894af6bbc5952de006
+      windows-ucrt64: f2cc7910798474cf96f34d20f535af981bbd89682a5e19918ffbf1c2a287ab06
+      linux-musl-x86_64: bfb54672cb37226da6b6816b75b2305e09a1f7f38bc09518f90be06dd5b3a6bd
+      linux-musl-arm64: c5a4f30126e284620e3293096837173c696709d2ad39e0fe1f50a2c98077747e
+      macos-x86_64: 46eddca042645e49d9f4162f54c9d904bb23b83fa1c6269e93f9e27a843ba11d
+      linux-gnu-arm64: 5683a932633c5f333ee96fd9e82b028195c252b9353249fdf4eae5ac34c3fdef
     image:
-      macos-arm64: 10a62e5f3cec186e5ce0de17bfe0d0e2da94d1b8203bf5ed6250f197c2cc16b3
-      linux-gnu-x86_64: bf4ebf847e8b46d594f90076d0f1d0c3732b72e49353a413a3a080e2732075b8
-      windows-ucrt64: 925b9cdd18e170044cd6ebd6887071d93e25b2565c481956abcb9de13847b688
-      linux-musl-x86_64: d48c4eb4a06b597c9b1a81e42a5bbd1aa11a0ddcb0a6e3e92663a72c6086a990
-      linux-musl-arm64: 0f2f90fc68ff42d032091d4c596d772a488d53407b05a169dbcb93b16b138bdf
-      macos-x86_64: 1e0de3ab4d93989e6f525db8faffcc34a1c590b69cc34535ad935258fe75738c
-      linux-gnu-arm64: 62a97db126a4aea146f42c4637b479678772454715ad746a66eb159fc3d7a3f2
+      macos-arm64: b03d8335f56ce75b3994fb901fb03f397bd23189a2a1fce2be886ffbda03f680
+      linux-gnu-x86_64: 092e8d3295600f2c99714b1757a0b8b4bc91a007429ca2f5a530a08fbc236dc5
+      windows-ucrt64: 512335ce15bc4db479907ac659ad75f89ac3953971c0aa0062d1d20785cdb521
+      linux-musl-x86_64: dff93740f339924396deaae21c85093732a98b9f70c30f4770ce7f87d278d35d
+      linux-musl-arm64: 8eb644b71b65e552cc1f024e46130f8dd7372dac9c085a2540a1858b20b49e2c
+      macos-x86_64: 04ecdf2a1136d357b3cf8084469629f43f83efc76ab596a3e44260616d016ba0
+      linux-gnu-arm64: 0c2914b1dda2d42d8890404f805c9e3988f5d7f19c1d8a17797a05f85f8a8cc2
     dll: # windows-only facet (install_as: x64-ucrt-ruby400.dll)
-      windows-ucrt64: 3a92a509bb09988a2470f0a2bb4751210ab8d42b3ff0fb6c67c71a5efc455709
+      windows-ucrt64: 9c8fd15b2a297461863dfc1f369fecc40423eff96b6b615fd56978d3395d8b2b
+
 
 package:
   name: metanorma
