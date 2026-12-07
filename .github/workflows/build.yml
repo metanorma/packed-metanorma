@@ -628,7 +628,24 @@ jobs:
           mkdir -p "$RUNNER_TEMP/compile"
           cp "$GITHUB_WORKSPACE/dist/$LEGACY" "$RUNNER_TEMP/fontist"
           for f in 'Inter' 'Source Han Sans' 'Cambria' 'Times New Roman'; do
-            "$RUNNER_TEMP/fontist" install "$f" || { echo "::error::fontist install '$f' failed"; exit 1; }
+            attempts=0
+            while :; do
+              rc=0
+              "$RUNNER_TEMP/fontist" install "$f" || rc=$?
+              [ "$rc" -eq 0 ] && break
+              attempts=$((attempts + 1))
+              # rc=137 is the aarch64-macos exec-time SIGKILL ('Killed: 9')
+              # on the ~311 MB adhoc-signed pressed copy — the kernel's
+              # signature verification under memory pressure; a fresh exec
+              # clears it (#319). Idempotent: a landed install makes the
+              # retry a no-op. Any other rc is a real failure.
+              if [ "$rc" -ne 137 ] || [ "$attempts" -ge 3 ]; then
+                echo "::error::fontist install '$f' failed (rc=$rc, attempt $attempts)"
+                exit 1
+              fi
+              echo "::warning::fontist install '$f' died rc=137 (exec-time SIGKILL, #319) — retry $attempts/3 in 10s"
+              sleep 10
+            done
           done
           # fontist#554's deeper half: the four installs land every font on
           # disk, but each add_font's index rebuild ADOPTS any on-disk index
