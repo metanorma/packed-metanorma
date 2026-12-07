@@ -174,29 +174,29 @@ installers:
 payloads:
   - name: metanorma
     version: 1.18.9 # the slice version (lock.slices[].version)
-    release: 1.19.1-1 # tebako-packages/metanorma tag
+    release: 1.19.1-3 # tebako-packages/metanorma tag
     assets:
       aarch64-macos:
         file: metanorma-1.19.1-macos-arm64.tfs
-        sha256: 185784c92a90e12ce0df9c0c3ef4c84b03f3f6c59d7c29ed44efb32ab9672807
+        sha256: bc1230ab18005dc731ce02d20b49a7d01148806ae47db3fc97f77aa8e9f60a2a
       x86_64-linux-gnu:
         file: metanorma-1.19.1-linux-gnu-x86_64.tfs
-        sha256: 5e2d7c766f72020db63e1e68d2a3e956f21dfde5d0195b04fdbea0f01b7cf029
+        sha256: 249cd396311ec4846c4aed368b91648eb9663eef01671f3a08c0103642736a9d
       x86_64-windows-ucrt:
         file: metanorma-1.19.1-windows-ucrt64.tfs
-        sha256: 0a185bbaee2dfcf9e25fa7b966abe9350001d57af7fc465642d6843f90b7c63f
+        sha256: 511acc6c38293bf10575b418a6ca27e4a5c7e3bfe9ee3c4d2ce0d02e003c1797
       x86_64-linux-musl:
         file: metanorma-1.19.1-linux-musl-x86_64.tfs
-        sha256: c915b129d0e92d3197beefb5ec46bab6636a319ebbc31630893759e2c4d5359d
+        sha256: d8c206f7b25b182d2915f1d3b948d47d15358ec667bbcbc99724bbaff5082d1d
       aarch64-linux-musl:
         file: metanorma-1.19.1-linux-musl-arm64.tfs
-        sha256: ceeb055820311455410012043c3df83988c1a7349b979244e4df0b22dd7a2099
+        sha256: 2146aae09664859de0c6d3f758bf600562f7c6c05c8527eafeb3bbbc7b720fc3
       x86_64-macos:
         file: metanorma-1.19.1-macos-x86_64.tfs
-        sha256: 963095b507bbf7dd18f1262312f1f6f4df9095626bd8811b5485657c66cc6888
+        sha256: 747e119559c448184d451a653f6af9d29cd571b11b8c309cf825e80949e8df8a
       aarch64-linux-gnu:
         file: metanorma-1.19.1-linux-gnu-arm64.tfs
-        sha256: 3186c1748367c97e9b22aa79191085559b2c18b9851dd98a5fafe09db7c7ebbb
+        sha256: 52b7f5d02533c4fb59c1b99326533fda592f0d32c10afcb4a53427c622721b83
   - name: openjdk
     # openjdk is a RUNTIME-kind payload: the feedstock release names the
     # assets to the runtime grammar (tebako-runtime-<tools>-<ver>-*).
