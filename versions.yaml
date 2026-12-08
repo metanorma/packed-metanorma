@@ -135,7 +135,7 @@ package:
   # The user-facing version = the metanorma payload version (the release
   # tag is v<this>). The composition's truth lives in the L2 package
   # manifest + the release's SHA256SUMS, not in an invented composite.
-  version: 1.19.1
+  version: 1.19.2
 
 # The installer containers (spec 16 §7): the product also ships as a
 # system pkg (macOS) and MSI (windows), built by tamatebako/tebako's ci
@@ -174,29 +174,29 @@ installers:
 payloads:
   - name: metanorma
     version: 1.18.9 # the slice version (lock.slices[].version)
-    release: 1.19.1-5 # tebako-packages/metanorma tag
+    release: 1.19.2-1 # tebako-packages/metanorma tag
     assets:
       aarch64-macos:
-        file: metanorma-1.19.1-macos-arm64.tfs
-        sha256: b44764ac91ace10f35e7a406544d79e2ebddbbcdd47f830434e3c6736bca2e06
+        file: metanorma-1.19.2-macos-arm64.tfs
+        sha256: 9948168a7d9aa6c3767b6951360ea7a7e75743b0c96a3d59a6fbd6446b12e5ed
       x86_64-linux-gnu:
-        file: metanorma-1.19.1-linux-gnu-x86_64.tfs
-        sha256: ab1e71b08430d1f4e438524537ccd3f848d7c9c6470c82e6d6269094341d57a0
+        file: metanorma-1.19.2-linux-gnu-x86_64.tfs
+        sha256: 98a084427945aa2ef92a382b07e2090b2515d3d0e96c5cdf8a3b26918f48fff9
       x86_64-windows-ucrt:
-        file: metanorma-1.19.1-windows-ucrt64.tfs
-        sha256: 14fa787fd03d382766ad3d9aa6461cb3895c6ad7bcb94e8aca91ed0eda114a5d
+        file: metanorma-1.19.2-windows-ucrt64.tfs
+        sha256: b1cd2d141d55e17ad97b77c799197f47410a548bcbdaed7eed6828f2ca3c61cf
       x86_64-linux-musl:
-        file: metanorma-1.19.1-linux-musl-x86_64.tfs
-        sha256: fd2ec15a9054a48d544935ab827382a36c23ba4941060ba513b294f2fe68afeb
+        file: metanorma-1.19.2-linux-musl-x86_64.tfs
+        sha256: 60209cf494dac8e78614c9c2bfc63a56d5089ef0f6936f76c7aa4a0c8a24f05f
       aarch64-linux-musl:
-        file: metanorma-1.19.1-linux-musl-arm64.tfs
-        sha256: dade38514b72c3ec8b14921df3dd657a0a5f07527595309aa3fe8f95a364bb47
+        file: metanorma-1.19.2-linux-musl-arm64.tfs
+        sha256: c24ff5d133684583c77773a1f3c718e3249ba2e9ff81a6aab46754d815748d64
       x86_64-macos:
-        file: metanorma-1.19.1-macos-x86_64.tfs
-        sha256: ac988be18f712ebec0662af6ac6940036d58c6fda3ccffde0b0743103715acf8
+        file: metanorma-1.19.2-macos-x86_64.tfs
+        sha256: 638aab2eb06896ecec14bb47e2f1c0d3e2f574e03522f659f7f806b4397e33ca
       aarch64-linux-gnu:
-        file: metanorma-1.19.1-linux-gnu-arm64.tfs
-        sha256: ff8d2a15f8fcad8354bd3e3924677472d07ef0d64905688dc1ad37e7898f1734
+        file: metanorma-1.19.2-linux-gnu-arm64.tfs
+        sha256: 61773464657b2ee69f4c3accf0bbc0dc704405ec0701cb187e8fe842994fa2a2
   - name: openjdk
     # openjdk is a RUNTIME-kind payload: the feedstock release names the
     # assets to the runtime grammar (tebako-runtime-<tools>-<ver>-*).
