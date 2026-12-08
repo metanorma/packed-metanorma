@@ -120,7 +120,6 @@ entries:
   - {name: sxp2yaml, slot: 0, entrypoint: /bin/sxp2yaml, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: thor, slot: 0, entrypoint: /bin/thor, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: tokenize, slot: 0, entrypoint: /bin/tokenize, runtime_ref: "@@RUNTIME_REF@@"}
-  - {name: ukiryu, slot: 0, entrypoint: /bin/ukiryu, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: unibuf, slot: 0, entrypoint: /bin/unibuf, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: w3c_api, slot: 0, entrypoint: /bin/w3c_api, runtime_ref: "@@RUNTIME_REF@@"}
   - {name: xsdvi, slot: 0, entrypoint: /bin/xsdvi, runtime_ref: "@@RUNTIME_REF@@"}
