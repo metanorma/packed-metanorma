@@ -80,12 +80,29 @@ tebako:
 
 runtime:
   # The runtime reference every package entry carries:
-  #   ruby@4.0.9;tebako=0.17.19;image
+  #   ruby@4.0.10;tebako=0.17.25;image
   # ruby moves to the 4.0 line ON PURPOSE: metanorma 1.17.0's DEFAULT flavor
   # declares runtime_requirement ruby "~> 4.0.0" — the 3.3 line now serves
   # only the explicit 1.17.0-ruby3.3 fallback flavor (owner decision — the
   # 2026-08-26 "hold 3.3 for the v1 benchmark comparison" note is
   # superseded; 1.17 runs ruby 4.0 as default).
+  # 0.17.25 is the darwin spawn-bridge line (packed-metanorma#305):
+  # tamatebako/ruby#163's injection-stripped bridge in the spawn hook —
+  # sass-embedded's dartaotruntime ships hardened-runtime signed WITHOUT
+  # com.apple.security.cs.allow-dyld-environment-variables, so on darwin 23
+  # dyld drops DYLD_INSERT_LIBRARIES for the child, the preload shim never
+  # enters it, and its in-image snapshot operand answered the host's ENOENT
+  # ("sass.snapshot is not an AOT snapshot" → the EOFError chain). A
+  # stripped verdict now routes the spawn through the windows argv bridge's
+  # own primitive: every embedded operand materialized to its host twin,
+  # the injection pair deliberately scrubbed for that child (named on
+  # TEBAKO_DEBUG_TFS); an honored verdict keeps the injection path
+  # byte-identical. The line also moves the ruby tips to
+  # 4.0.10 / 3.4.13 / 3.3.14.
+  # DRAFT STATE: the sha256 block below still mirrors v0.17.19 — it is
+  # rewritten from v0.17.25's published .sha256 sidecars (cross-checked
+  # against the registry's 4.0.10-0.17.25 rows) when the tag lands; the
+  # PR stays draft until then.
   # 0.17.19 is the line the feedstock presses against (tebako v2.8.92's
   # link unit): the windows native-data seam that serves rhoella's Rust
   # core the declared rhoella-cldr subtree — at press time and at dispatch
@@ -106,9 +123,9 @@ runtime:
   # and the registry render landed all platforms on 0.17.17) — the
   # digests below mirror the line's published .sha256 sidecars,
   # cross-checked against the registry's 4.0.9-0.17.17 rows.
-  release: v0.17.19 # tamatebako/tebako-runtime-ruby line (the release tag the registry rows name)
-  tebako: 0.17.19 # the runtime line (tebako=<abi> in the ref)
-  ruby: 4.0.9 # the interpreter version
+  release: v0.17.25 # tamatebako/tebako-runtime-ruby line (the release tag the registry rows name)
+  tebako: 0.17.25 # the runtime line (tebako=<abi> in the ref)
+  ruby: 4.0.10 # the interpreter version
   sha256:
     exe:
       macos-arm64: 5afd76ad44f116852434ae2f002e34f9b35d9c3479b8f011a8c34f4f9b38f660
